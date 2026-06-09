@@ -1,0 +1,3536 @@
+[{
+  "_id": "default_specs",
+  "n": {
+    "Cloth Helmets": {
+      "HEAD_CLOTH_MORGANA": {
+        "nid": "HEAD_CLOTH_MORGANA",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_CLOTH_SET1": {
+        "nid": "HEAD_CLOTH_SET1",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "HEAD_CLOTH_FEY": {
+        "nid": "HEAD_CLOTH_FEY",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_CLOTH_KEEPER": {
+        "nid": "HEAD_CLOTH_KEEPER",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_CLOTH_SET2": {
+        "nid": "HEAD_CLOTH_SET2",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "HEAD_CLOTH_SET3": {
+        "nid": "HEAD_CLOTH_SET3",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "HEAD_CLOTH_AVALON": {
+        "nid": "HEAD_CLOTH_AVALON",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_CLOTH_HELL": {
+        "nid": "HEAD_CLOTH_HELL",
+        "lvl": 0,
+        "tr": "Cloth Helmets",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      }
+    },
+    "Planks": {
+      "Tier 8": {
+        "nid": "Tier 8",
+        "lvl": 0,
+        "tr": "Planks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 4": {
+        "nid": "Tier 4",
+        "lvl": 0,
+        "tr": "Planks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 5": {
+        "nid": "Tier 5",
+        "lvl": 0,
+        "tr": "Planks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 6": {
+        "nid": "Tier 6",
+        "lvl": 0,
+        "tr": "Planks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 7": {
+        "nid": "Tier 7",
+        "lvl": 0,
+        "tr": "Planks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      }
+    },
+    "Plate Shoes": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "SHOES_PLATE_AVALON": {
+        "nid": "SHOES_PLATE_AVALON",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_PLATE_KEEPER": {
+        "nid": "SHOES_PLATE_KEEPER",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_PLATE_SET1": {
+        "nid": "SHOES_PLATE_SET1",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_PLATE_SET2": {
+        "nid": "SHOES_PLATE_SET2",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_PLATE_SET3": {
+        "nid": "SHOES_PLATE_SET3",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_PLATE_UNDEAD": {
+        "nid": "SHOES_PLATE_UNDEAD",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_PLATE_FEY": {
+        "nid": "SHOES_PLATE_FEY",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_PLATE_HELL": {
+        "nid": "SHOES_PLATE_HELL",
+        "lvl": 0,
+        "tr": "Plate Shoes",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      }
+    },
+    "Crossbows": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_CROSSBOW_CANNON_AVALON": {
+        "nid": "2H_CROSSBOW_CANNON_AVALON",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALCROSSBOW_CRYSTAL": {
+        "nid": "2H_DUALCROSSBOW_CRYSTAL",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALCROSSBOW_HELL": {
+        "nid": "2H_DUALCROSSBOW_HELL",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_REPEATINGCROSSBOW_UNDEAD": {
+        "nid": "2H_REPEATINGCROSSBOW_UNDEAD",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_1HCROSSBOW": {
+        "nid": "MAIN_1HCROSSBOW",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_CROSSBOW": {
+        "nid": "2H_CROSSBOW",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_CROSSBOWLARGE": {
+        "nid": "2H_CROSSBOWLARGE",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_CROSSBOWLARGE_MORGANA": {
+        "nid": "2H_CROSSBOWLARGE_MORGANA",
+        "lvl": 0,
+        "tr": "Crossbows",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "War Gloves": {
+      "2H_KNUCKLES_KEEPER": {
+        "nid": "2H_KNUCKLES_KEEPER",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_KNUCKLES_HELL": {
+        "nid": "2H_KNUCKLES_HELL",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_KNUCKLES_MORGANA": {
+        "nid": "2H_KNUCKLES_MORGANA",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_KNUCKLES_SET1": {
+        "nid": "2H_KNUCKLES_SET1",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_KNUCKLES_SET2": {
+        "nid": "2H_KNUCKLES_SET2",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_KNUCKLES_SET3": {
+        "nid": "2H_KNUCKLES_SET3",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_KNUCKLES_AVALON": {
+        "nid": "2H_KNUCKLES_AVALON",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_KNUCKLES_CRYSTAL": {
+        "nid": "2H_KNUCKLES_CRYSTAL",
+        "lvl": 0,
+        "tr": "War Gloves",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Arcane Staves": {
+      "MAIN_ARCANESTAFF_UNDEAD": {
+        "nid": "MAIN_ARCANESTAFF_UNDEAD",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_ARCANE_RINGPAIR_AVALON": {
+        "nid": "2H_ARCANE_RINGPAIR_AVALON",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ENIGMATICORB_MORGANA": {
+        "nid": "2H_ENIGMATICORB_MORGANA",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ENIGMATICSTAFF": {
+        "nid": "2H_ENIGMATICSTAFF",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_ARCANESTAFF": {
+        "nid": "MAIN_ARCANESTAFF",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ARCANESTAFF": {
+        "nid": "2H_ARCANESTAFF",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ARCANESTAFF_CRYSTAL": {
+        "nid": "2H_ARCANESTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ARCANESTAFF_HELL": {
+        "nid": "2H_ARCANESTAFF_HELL",
+        "lvl": 0,
+        "tr": "Arcane Staves",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Daggers": {
+      "MAIN_RAPIER_MORGANA": {
+        "nid": "MAIN_RAPIER_MORGANA",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Daggers",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_DAGGERPAIR": {
+        "nid": "2H_DAGGERPAIR",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALSICKLE_UNDEAD": {
+        "nid": "2H_DUALSICKLE_UNDEAD",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_DAGGER_HELL": {
+        "nid": "MAIN_DAGGER_HELL",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_CLAWPAIR": {
+        "nid": "2H_CLAWPAIR",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DAGGERPAIR_CRYSTAL": {
+        "nid": "2H_DAGGERPAIR_CRYSTAL",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DAGGER_KATAR_AVALON": {
+        "nid": "2H_DAGGER_KATAR_AVALON",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_DAGGER": {
+        "nid": "MAIN_DAGGER",
+        "lvl": 0,
+        "tr": "Daggers",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Cursed Staves": {
+      "2H_DEMONICSTAFF": {
+        "nid": "2H_DEMONICSTAFF",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SKULLORB_HELL": {
+        "nid": "2H_SKULLORB_HELL",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_CURSEDSTAFF": {
+        "nid": "MAIN_CURSEDSTAFF",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_CURSEDSTAFF_CRYSTAL": {
+        "nid": "MAIN_CURSEDSTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_CURSEDSTAFF_MORGANA": {
+        "nid": "2H_CURSEDSTAFF_MORGANA",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_CURSEDSTAFF_AVALON": {
+        "nid": "MAIN_CURSEDSTAFF_AVALON",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_CURSEDSTAFF_UNDEAD": {
+        "nid": "MAIN_CURSEDSTAFF_UNDEAD",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_CURSEDSTAFF": {
+        "nid": "2H_CURSEDSTAFF",
+        "lvl": 0,
+        "tr": "Cursed Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Fire Staves": {
+      "2H_FIRESTAFF_HELL": {
+        "nid": "2H_FIRESTAFF_HELL",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_INFERNOSTAFF": {
+        "nid": "2H_INFERNOSTAFF",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_FIRESTAFF": {
+        "nid": "MAIN_FIRESTAFF",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_FIRESTAFF_KEEPER": {
+        "nid": "MAIN_FIRESTAFF_KEEPER",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_FIRESTAFF": {
+        "nid": "2H_FIRESTAFF",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_FIRE_RINGPAIR_AVALON": {
+        "nid": "2H_FIRE_RINGPAIR_AVALON",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_INFERNOSTAFF_MORGANA": {
+        "nid": "2H_INFERNOSTAFF_MORGANA",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_FIRESTAFF_CRYSTAL": {
+        "nid": "MAIN_FIRESTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Fire Staves",
+        "st": "Mage's Tower",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Fishing Gear": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Fishing Gear",
+        "sp": 60,
+        "qp": 1.5
+      },
+      "ARMOR_GATHERER_FISH": {
+        "nid": "ARMOR_GATHERER_FISH",
+        "lvl": 0,
+        "tr": "Fishing Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "HEAD_GATHERER_FISH": {
+        "nid": "HEAD_GATHERER_FISH",
+        "lvl": 0,
+        "tr": "Fishing Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "SHOES_GATHERER_FISH": {
+        "nid": "SHOES_GATHERER_FISH",
+        "lvl": 0,
+        "tr": "Fishing Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      }
+    },
+    "Leather": {
+      "Tier 6": {
+        "nid": "Tier 6",
+        "lvl": 0,
+        "tr": "Leather",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 7": {
+        "nid": "Tier 7",
+        "lvl": 0,
+        "tr": "Leather",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 8": {
+        "nid": "Tier 8",
+        "lvl": 0,
+        "tr": "Leather",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 4": {
+        "nid": "Tier 4",
+        "lvl": 0,
+        "tr": "Leather",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 5": {
+        "nid": "Tier 5",
+        "lvl": 0,
+        "tr": "Leather",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      }
+    },
+    "Bows": {
+      "2H_BOW_CRYSTAL": {
+        "nid": "2H_BOW_CRYSTAL",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_BOW_HELL": {
+        "nid": "2H_BOW_HELL",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_BOW_KEEPER": {
+        "nid": "2H_BOW_KEEPER",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Bows",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_BOW_AVALON": {
+        "nid": "2H_BOW_AVALON",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_LONGBOW": {
+        "nid": "2H_LONGBOW",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_LONGBOW_UNDEAD": {
+        "nid": "2H_LONGBOW_UNDEAD",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_WARBOW": {
+        "nid": "2H_WARBOW",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_BOW": {
+        "nid": "2H_BOW",
+        "lvl": 0,
+        "tr": "Bows",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Quarterstaffs": {
+      "2H_DOUBLEBLADEDSTAFF": {
+        "nid": "2H_DOUBLEBLADEDSTAFF",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DOUBLEBLADEDSTAFF_CRYSTAL": {
+        "nid": "2H_DOUBLEBLADEDSTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_QUARTERSTAFF_AVALON": {
+        "nid": "2H_QUARTERSTAFF_AVALON",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_TWINSCYTHE_HELL": {
+        "nid": "2H_TWINSCYTHE_HELL",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_IRONCLADEDSTAFF": {
+        "nid": "2H_IRONCLADEDSTAFF",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_QUARTERSTAFF": {
+        "nid": "2H_QUARTERSTAFF",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ROCKSTAFF_KEEPER": {
+        "nid": "2H_ROCKSTAFF_KEEPER",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_COMBATSTAFF_MORGANA": {
+        "nid": "2H_COMBATSTAFF_MORGANA",
+        "lvl": 0,
+        "tr": "Quarterstaffs",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Spears": {
+      "MAIN_SPEAR": {
+        "nid": "MAIN_SPEAR",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_SPEAR_KEEPER": {
+        "nid": "MAIN_SPEAR_KEEPER",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SPEAR": {
+        "nid": "2H_SPEAR",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_SPEAR_LANCE_AVALON": {
+        "nid": "MAIN_SPEAR_LANCE_AVALON",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Spears",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_GLAIVE": {
+        "nid": "2H_GLAIVE",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_GLAIVE_CRYSTAL": {
+        "nid": "2H_GLAIVE_CRYSTAL",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HARPOON_HELL": {
+        "nid": "2H_HARPOON_HELL",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_TRIDENT_UNDEAD": {
+        "nid": "2H_TRIDENT_UNDEAD",
+        "lvl": 0,
+        "tr": "Spears",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Hammers & Banners": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Hammers & Banners",
+        "sp": 30,
+        "qp": 0.75,
+        "ian": true
+      },
+      "2H_TOOL_SIEGEHAMMER": {
+        "nid": "2H_TOOL_SIEGEHAMMER",
+        "lvl": 0,
+        "tr": "Hammers & Banners",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 310,
+        "qp": 0.75,
+        "ian": true
+      },
+      "SIEGE_BANNER": {
+        "nid": "SIEGE_BANNER",
+        "lvl": 0,
+        "tr": "Hammers & Banners",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 310,
+        "qp": 0.75,
+        "ian": true
+      }
+    },
+    "Leather Helmets": {
+      "HEAD_LEATHER_MORGANA": {
+        "nid": "HEAD_LEATHER_MORGANA",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_LEATHER_SET1": {
+        "nid": "HEAD_LEATHER_SET1",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "HEAD_LEATHER_SET3": {
+        "nid": "HEAD_LEATHER_SET3",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "HEAD_LEATHER_UNDEAD": {
+        "nid": "HEAD_LEATHER_UNDEAD",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_LEATHER_AVALON": {
+        "nid": "HEAD_LEATHER_AVALON",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_LEATHER_SET2": {
+        "nid": "HEAD_LEATHER_SET2",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "HEAD_LEATHER_FEY": {
+        "nid": "HEAD_LEATHER_FEY",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_LEATHER_HELL": {
+        "nid": "HEAD_LEATHER_HELL",
+        "lvl": 0,
+        "tr": "Leather Helmets",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      }
+    },
+    "Plate Helmets": {
+      "HEAD_PLATE_FEY": {
+        "nid": "HEAD_PLATE_FEY",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_PLATE_HELL": {
+        "nid": "HEAD_PLATE_HELL",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_PLATE_SET1": {
+        "nid": "HEAD_PLATE_SET1",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "HEAD_PLATE_SET2": {
+        "nid": "HEAD_PLATE_SET2",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "HEAD_PLATE_AVALON": {
+        "nid": "HEAD_PLATE_AVALON",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_PLATE_KEEPER": {
+        "nid": "HEAD_PLATE_KEEPER",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "HEAD_PLATE_SET3": {
+        "nid": "HEAD_PLATE_SET3",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "HEAD_PLATE_UNDEAD": {
+        "nid": "HEAD_PLATE_UNDEAD",
+        "lvl": 0,
+        "tr": "Plate Helmets",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      }
+    },
+    "Maces": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Maces",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_FLAIL": {
+        "nid": "2H_FLAIL",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_MACE_CRYSTAL": {
+        "nid": "MAIN_MACE_CRYSTAL",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_MACE_HELL": {
+        "nid": "MAIN_MACE_HELL",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_ROCKMACE_KEEPER": {
+        "nid": "MAIN_ROCKMACE_KEEPER",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALMACE_AVALON": {
+        "nid": "2H_DUALMACE_AVALON",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_MACE": {
+        "nid": "2H_MACE",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_MACE_MORGANA": {
+        "nid": "2H_MACE_MORGANA",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_MACE": {
+        "nid": "MAIN_MACE",
+        "lvl": 0,
+        "tr": "Maces",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Potions": {
+      "POTION_BERSERK": {
+        "nid": "POTION_BERSERK",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_LAVA": {
+        "nid": "POTION_LAVA",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_SLOWFIELD": {
+        "nid": "POTION_SLOWFIELD",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_ACID": {
+        "nid": "POTION_ACID",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_ENERGY": {
+        "nid": "POTION_ENERGY",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Potions",
+        "sp": 30,
+        "ian": true
+      },
+      "POTION_CLEANSE": {
+        "nid": "POTION_CLEANSE",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_COOLDOWN": {
+        "nid": "POTION_COOLDOWN",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_GATHER": {
+        "nid": "POTION_GATHER",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_HEAL": {
+        "nid": "POTION_HEAL",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_REVIVE": {
+        "nid": "POTION_REVIVE",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_STONESKIN": {
+        "nid": "POTION_STONESKIN",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_TORNADO": {
+        "nid": "POTION_TORNADO",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "ALCOHOL": {
+        "nid": "ALCOHOL",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_CLEANSE2": {
+        "nid": "POTION_CLEANSE2",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      },
+      "POTION_MOB_RESET": {
+        "nid": "POTION_MOB_RESET",
+        "lvl": 0,
+        "tr": "Potions",
+        "st": "Alchemist's Lab",
+        "sp": 18,
+        "sa": 250,
+        "ian": true
+      }
+    },
+    "Fiber Gathering Gear": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Fiber Gathering Gear",
+        "sp": 60,
+        "qp": 1.5
+      },
+      "ARMOR_GATHERER_FIBER": {
+        "nid": "ARMOR_GATHERER_FIBER",
+        "lvl": 0,
+        "tr": "Fiber Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "HEAD_GATHERER_FIBER": {
+        "nid": "HEAD_GATHERER_FIBER",
+        "lvl": 0,
+        "tr": "Fiber Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "SHOES_GATHERER_FIBER": {
+        "nid": "SHOES_GATHERER_FIBER",
+        "lvl": 0,
+        "tr": "Fiber Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      }
+    },
+    "Stone Gathering Gear": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Stone Gathering Gear",
+        "sp": 60,
+        "qp": 1.5
+      },
+      "ARMOR_GATHERER_ROCK": {
+        "nid": "ARMOR_GATHERER_ROCK",
+        "lvl": 0,
+        "tr": "Stone Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "HEAD_GATHERER_ROCK": {
+        "nid": "HEAD_GATHERER_ROCK",
+        "lvl": 0,
+        "tr": "Stone Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "SHOES_GATHERER_ROCK": {
+        "nid": "SHOES_GATHERER_ROCK",
+        "lvl": 0,
+        "tr": "Stone Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      }
+    },
+    "Metal Bars": {
+      "Tier 4": {
+        "nid": "Tier 4",
+        "lvl": 0,
+        "tr": "Metal Bars",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 5": {
+        "nid": "Tier 5",
+        "lvl": 0,
+        "tr": "Metal Bars",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 6": {
+        "nid": "Tier 6",
+        "lvl": 0,
+        "tr": "Metal Bars",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 7": {
+        "nid": "Tier 7",
+        "lvl": 0,
+        "tr": "Metal Bars",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 8": {
+        "nid": "Tier 8",
+        "lvl": 0,
+        "tr": "Metal Bars",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      }
+    },
+    "Torches": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Torches",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "OFF_HORN_KEEPER": {
+        "nid": "OFF_HORN_KEEPER",
+        "lvl": 0,
+        "tr": "Torches",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_JESTERCANE_HELL": {
+        "nid": "OFF_JESTERCANE_HELL",
+        "lvl": 0,
+        "tr": "Torches",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_LAMP_UNDEAD": {
+        "nid": "OFF_LAMP_UNDEAD",
+        "lvl": 0,
+        "tr": "Torches",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_TALISMAN_AVALON": {
+        "nid": "OFF_TALISMAN_AVALON",
+        "lvl": 0,
+        "tr": "Torches",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_TORCH": {
+        "nid": "OFF_TORCH",
+        "lvl": 0,
+        "tr": "Torches",
+        "st": "Hunter's Lodge",
+        "sp": 90,
+        "sa": 250,
+        "qp": 2.25,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_TORCH_CRYSTAL": {
+        "nid": "OFF_TORCH_CRYSTAL",
+        "lvl": 0,
+        "tr": "Torches",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Cloth Shoes": {
+      "SHOES_CLOTH_MORGANA": {
+        "nid": "SHOES_CLOTH_MORGANA",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_CLOTH_SET1": {
+        "nid": "SHOES_CLOTH_SET1",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_CLOTH_SET3": {
+        "nid": "SHOES_CLOTH_SET3",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "SHOES_CLOTH_AVALON": {
+        "nid": "SHOES_CLOTH_AVALON",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_CLOTH_HELL": {
+        "nid": "SHOES_CLOTH_HELL",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_CLOTH_KEEPER": {
+        "nid": "SHOES_CLOTH_KEEPER",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_CLOTH_SET2": {
+        "nid": "SHOES_CLOTH_SET2",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_CLOTH_FEY": {
+        "nid": "SHOES_CLOTH_FEY",
+        "lvl": 0,
+        "tr": "Cloth Shoes",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      }
+    },
+    "Axes": {
+      "2H_HALBERD": {
+        "nid": "2H_HALBERD",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SCYTHE_HELL": {
+        "nid": "2H_SCYTHE_HELL",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_AXE": {
+        "nid": "MAIN_AXE",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Axes",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_HALBERD_MORGANA": {
+        "nid": "2H_HALBERD_MORGANA",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SCYTHE_CRYSTAL": {
+        "nid": "2H_SCYTHE_CRYSTAL",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_AXE": {
+        "nid": "2H_AXE",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_AXE_AVALON": {
+        "nid": "2H_AXE_AVALON",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALAXE_KEEPER": {
+        "nid": "2H_DUALAXE_KEEPER",
+        "lvl": 0,
+        "tr": "Axes",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Shapeshifter Staves": {
+      "2H_SHAPESHIFTER_AVALON": {
+        "nid": "2H_SHAPESHIFTER_AVALON",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SHAPESHIFTER_CRYSTAL": {
+        "nid": "2H_SHAPESHIFTER_CRYSTAL",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SHAPESHIFTER_MORGANA": {
+        "nid": "2H_SHAPESHIFTER_MORGANA",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SHAPESHIFTER_SET1": {
+        "nid": "2H_SHAPESHIFTER_SET1",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SHAPESHIFTER_SET2": {
+        "nid": "2H_SHAPESHIFTER_SET2",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SHAPESHIFTER_SET3": {
+        "nid": "2H_SHAPESHIFTER_SET3",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_SHAPESHIFTER_HELL": {
+        "nid": "2H_SHAPESHIFTER_HELL",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_SHAPESHIFTER_KEEPER": {
+        "nid": "2H_SHAPESHIFTER_KEEPER",
+        "lvl": 0,
+        "tr": "Shapeshifter Staves",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Cloth": {
+      "Tier 4": {
+        "nid": "Tier 4",
+        "lvl": 0,
+        "tr": "Cloth",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 5": {
+        "nid": "Tier 5",
+        "lvl": 0,
+        "tr": "Cloth",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 6": {
+        "nid": "Tier 6",
+        "lvl": 0,
+        "tr": "Cloth",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 7": {
+        "nid": "Tier 7",
+        "lvl": 0,
+        "tr": "Cloth",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 8": {
+        "nid": "Tier 8",
+        "lvl": 0,
+        "tr": "Cloth",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      }
+    },
+    "Tomes": {
+      "OFF_DEMONSKULL_HELL": {
+        "nid": "OFF_DEMONSKULL_HELL",
+        "lvl": 0,
+        "tr": "Tomes",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_ORB_MORGANA": {
+        "nid": "OFF_ORB_MORGANA",
+        "lvl": 0,
+        "tr": "Tomes",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_TOME_CRYSTAL": {
+        "nid": "OFF_TOME_CRYSTAL",
+        "lvl": 0,
+        "tr": "Tomes",
+        "st": "Mage's Tower",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_TOTEM_KEEPER": {
+        "nid": "OFF_TOTEM_KEEPER",
+        "lvl": 0,
+        "tr": "Tomes",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Tomes",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "OFF_BOOK": {
+        "nid": "OFF_BOOK",
+        "lvl": 0,
+        "tr": "Tomes",
+        "st": "Mage's Tower",
+        "sp": 90,
+        "sa": 250,
+        "qp": 2.25,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_CENSER_AVALON": {
+        "nid": "OFF_CENSER_AVALON",
+        "lvl": 0,
+        "tr": "Tomes",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Leather Shoes": {
+      "SHOES_LEATHER_AVALON": {
+        "nid": "SHOES_LEATHER_AVALON",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_LEATHER_FEY": {
+        "nid": "SHOES_LEATHER_FEY",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_LEATHER_HELL": {
+        "nid": "SHOES_LEATHER_HELL",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_LEATHER_MORGANA": {
+        "nid": "SHOES_LEATHER_MORGANA",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "SHOES_LEATHER_SET1": {
+        "nid": "SHOES_LEATHER_SET1",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_LEATHER_SET2": {
+        "nid": "SHOES_LEATHER_SET2",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_LEATHER_SET3": {
+        "nid": "SHOES_LEATHER_SET3",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "SHOES_LEATHER_UNDEAD": {
+        "nid": "SHOES_LEATHER_UNDEAD",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Leather Shoes",
+        "sp": 30,
+        "qp": 0.75
+      }
+    },
+    "Stone Blocks": {
+      "Tier 7": {
+        "nid": "Tier 7",
+        "lvl": 0,
+        "tr": "Stone Blocks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 8": {
+        "nid": "Tier 8",
+        "lvl": 0,
+        "tr": "Stone Blocks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 4": {
+        "nid": "Tier 4",
+        "lvl": 0,
+        "tr": "Stone Blocks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 5": {
+        "nid": "Tier 5",
+        "lvl": 0,
+        "tr": "Stone Blocks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Tier 6": {
+        "nid": "Tier 6",
+        "lvl": 0,
+        "tr": "Stone Blocks",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      }
+    },
+    "Frost Staves": {
+      "2H_ICEGAUNTLETS_HELL": {
+        "nid": "2H_ICEGAUNTLETS_HELL",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_FROSTSTAFF_AVALON": {
+        "nid": "MAIN_FROSTSTAFF_AVALON",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_FROSTSTAFF_KEEPER": {
+        "nid": "MAIN_FROSTSTAFF_KEEPER",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_FROSTSTAFF": {
+        "nid": "2H_FROSTSTAFF",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_FROSTSTAFF_CRYSTAL": {
+        "nid": "2H_FROSTSTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_ICECRYSTAL_UNDEAD": {
+        "nid": "2H_ICECRYSTAL_UNDEAD",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_FROSTSTAFF": {
+        "nid": "MAIN_FROSTSTAFF",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_GLACIALSTAFF": {
+        "nid": "2H_GLACIALSTAFF",
+        "lvl": 0,
+        "tr": "Frost Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Cloth Armor": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "ARMOR_CLOTH_AVALON": {
+        "nid": "ARMOR_CLOTH_AVALON",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_FEY": {
+        "nid": "ARMOR_CLOTH_FEY",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_SET1": {
+        "nid": "ARMOR_CLOTH_SET1",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_SET3": {
+        "nid": "ARMOR_CLOTH_SET3",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_HELL": {
+        "nid": "ARMOR_CLOTH_HELL",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_KEEPER": {
+        "nid": "ARMOR_CLOTH_KEEPER",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_MORGANA": {
+        "nid": "ARMOR_CLOTH_MORGANA",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_CLOTH_SET2": {
+        "nid": "ARMOR_CLOTH_SET2",
+        "lvl": 0,
+        "tr": "Cloth Armor",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      }
+    },
+    "Shields": {
+      "OFF_SHIELD_CRYSTAL": {
+        "nid": "OFF_SHIELD_CRYSTAL",
+        "lvl": 0,
+        "tr": "Shields",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_SHIELD_HELL": {
+        "nid": "OFF_SHIELD_HELL",
+        "lvl": 0,
+        "tr": "Shields",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_SPIKEDSHIELD_MORGANA": {
+        "nid": "OFF_SPIKEDSHIELD_MORGANA",
+        "lvl": 0,
+        "tr": "Shields",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_TOWERSHIELD_UNDEAD": {
+        "nid": "OFF_TOWERSHIELD_UNDEAD",
+        "lvl": 0,
+        "tr": "Shields",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Shields",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "OFF_SHIELD": {
+        "nid": "OFF_SHIELD",
+        "lvl": 0,
+        "tr": "Shields",
+        "st": "Warrior's Forge",
+        "sp": 90,
+        "sa": 250,
+        "qp": 2.25,
+        "qa": 6,
+        "acb": true
+      },
+      "OFF_SHIELD_AVALON": {
+        "nid": "OFF_SHIELD_AVALON",
+        "lvl": 0,
+        "tr": "Shields",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Leather Armor": {
+      "ARMOR_LEATHER_AVALON": {
+        "nid": "ARMOR_LEATHER_AVALON",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_LEATHER_FEY": {
+        "nid": "ARMOR_LEATHER_FEY",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_LEATHER_SET1": {
+        "nid": "ARMOR_LEATHER_SET1",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "ARMOR_LEATHER_SET2": {
+        "nid": "ARMOR_LEATHER_SET2",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "ARMOR_LEATHER_UNDEAD": {
+        "nid": "ARMOR_LEATHER_UNDEAD",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "ARMOR_LEATHER_HELL": {
+        "nid": "ARMOR_LEATHER_HELL",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_LEATHER_MORGANA": {
+        "nid": "ARMOR_LEATHER_MORGANA",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_LEATHER_SET3": {
+        "nid": "ARMOR_LEATHER_SET3",
+        "lvl": 0,
+        "tr": "Leather Armor",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      }
+    },
+    "Swords": {
+      "2H_CLAYMORE": {
+        "nid": "2H_CLAYMORE",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALSCIMITAR_UNDEAD": {
+        "nid": "2H_DUALSCIMITAR_UNDEAD",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_SWORD": {
+        "nid": "MAIN_SWORD",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_SWORD_CRYSTAL": {
+        "nid": "MAIN_SWORD_CRYSTAL",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Swords",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_CLAYMORE_AVALON": {
+        "nid": "2H_CLAYMORE_AVALON",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_CLEAVER_HELL": {
+        "nid": "2H_CLEAVER_HELL",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALSWORD": {
+        "nid": "2H_DUALSWORD",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_SCIMITAR_MORGANA": {
+        "nid": "MAIN_SCIMITAR_MORGANA",
+        "lvl": 0,
+        "tr": "Swords",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Holy Staves": {
+      "2H_HOLYSTAFF": {
+        "nid": "2H_HOLYSTAFF",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HOLYSTAFF_HELL": {
+        "nid": "2H_HOLYSTAFF_HELL",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HOLYSTAFF_UNDEAD": {
+        "nid": "2H_HOLYSTAFF_UNDEAD",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_HOLYSTAFF": {
+        "nid": "MAIN_HOLYSTAFF",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_DIVINESTAFF": {
+        "nid": "2H_DIVINESTAFF",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HOLYSTAFF_CRYSTAL": {
+        "nid": "2H_HOLYSTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_HOLYSTAFF_AVALON": {
+        "nid": "MAIN_HOLYSTAFF_AVALON",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_HOLYSTAFF_MORGANA": {
+        "nid": "MAIN_HOLYSTAFF_MORGANA",
+        "lvl": 0,
+        "tr": "Holy Staves",
+        "st": "Mage's Tower",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Hammers": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Hammers",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_HAMMER": {
+        "nid": "2H_HAMMER",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HAMMER_AVALON": {
+        "nid": "2H_HAMMER_AVALON",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HAMMER_CRYSTAL": {
+        "nid": "2H_HAMMER_CRYSTAL",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_HAMMER_UNDEAD": {
+        "nid": "2H_HAMMER_UNDEAD",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_DUALHAMMER_HELL": {
+        "nid": "2H_DUALHAMMER_HELL",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_POLEHAMMER": {
+        "nid": "2H_POLEHAMMER",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_RAM_KEEPER": {
+        "nid": "2H_RAM_KEEPER",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_HAMMER": {
+        "nid": "MAIN_HAMMER",
+        "lvl": 0,
+        "tr": "Hammers",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Tracking": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Tracking",
+        "sp": 30,
+        "qp": 0.75,
+        "ian": true
+      },
+      "2H_TOOL_TRACKING": {
+        "nid": "2H_TOOL_TRACKING",
+        "lvl": 0,
+        "tr": "Tracking",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "ian": true
+      }
+    },
+    "Ore Gathering Gear": {
+      "ARMOR_GATHERER_ORE": {
+        "nid": "ARMOR_GATHERER_ORE",
+        "lvl": 0,
+        "tr": "Ore Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "HEAD_GATHERER_ORE": {
+        "nid": "HEAD_GATHERER_ORE",
+        "lvl": 0,
+        "tr": "Ore Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "SHOES_GATHERER_ORE": {
+        "nid": "SHOES_GATHERER_ORE",
+        "lvl": 0,
+        "tr": "Ore Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Ore Gathering Gear",
+        "sp": 60,
+        "qp": 1.5
+      }
+    },
+    "Wood Gathering Gear": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Wood Gathering Gear",
+        "sp": 60,
+        "qp": 1.5
+      },
+      "ARMOR_GATHERER_WOOD": {
+        "nid": "ARMOR_GATHERER_WOOD",
+        "lvl": 0,
+        "tr": "Wood Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "HEAD_GATHERER_WOOD": {
+        "nid": "HEAD_GATHERER_WOOD",
+        "lvl": 0,
+        "tr": "Wood Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "SHOES_GATHERER_WOOD": {
+        "nid": "SHOES_GATHERER_WOOD",
+        "lvl": 0,
+        "tr": "Wood Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      }
+    },
+    "Plate Armor": {
+      "ARMOR_PLATE_AVALON": {
+        "nid": "ARMOR_PLATE_AVALON",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_PLATE_FEY": {
+        "nid": "ARMOR_PLATE_FEY",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_PLATE_HELL": {
+        "nid": "ARMOR_PLATE_HELL",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_PLATE_KEEPER": {
+        "nid": "ARMOR_PLATE_KEEPER",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      },
+      "ARMOR_PLATE_SET1": {
+        "nid": "ARMOR_PLATE_SET1",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "ARMOR_PLATE_SET2": {
+        "nid": "ARMOR_PLATE_SET2",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "ARMOR_PLATE_SET3": {
+        "nid": "ARMOR_PLATE_SET3",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "ARMOR_PLATE_UNDEAD": {
+        "nid": "ARMOR_PLATE_UNDEAD",
+        "lvl": 0,
+        "tr": "Plate Armor",
+        "st": "Warrior's Forge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6
+      }
+    },
+    "Nature Staves": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "sp": 30,
+        "qp": 0.75
+      },
+      "2H_NATURESTAFF": {
+        "nid": "2H_NATURESTAFF",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_NATURESTAFF_HELL": {
+        "nid": "2H_NATURESTAFF_HELL",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "at": "Soul",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_NATURESTAFF_KEEPER": {
+        "nid": "2H_NATURESTAFF_KEEPER",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "at": "Relic",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_NATURESTAFF": {
+        "nid": "MAIN_NATURESTAFF",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_NATURESTAFF_AVALON": {
+        "nid": "MAIN_NATURESTAFF_AVALON",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "at": "Avalonian",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_NATURESTAFF_CRYSTAL": {
+        "nid": "MAIN_NATURESTAFF_CRYSTAL",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "at": "Crystal",
+        "sp": 2.15,
+        "sa": 250,
+        "qp": 0.05,
+        "qa": 6,
+        "acb": true
+      },
+      "2H_WILDSTAFF": {
+        "nid": "2H_WILDSTAFF",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75,
+        "qa": 6,
+        "acb": true
+      },
+      "MAIN_NATURESTAFF_KEEPER": {
+        "nid": "MAIN_NATURESTAFF_KEEPER",
+        "lvl": 0,
+        "tr": "Nature Staves",
+        "st": "Hunter's Lodge",
+        "at": "Rune",
+        "sp": 15,
+        "sa": 250,
+        "qp": 0.375,
+        "qa": 6,
+        "acb": true
+      }
+    },
+    "Hide Gathering Gear": {
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Hide Gathering Gear",
+        "sp": 60,
+        "qp": 1.5
+      },
+      "ARMOR_GATHERER_HIDE": {
+        "nid": "ARMOR_GATHERER_HIDE",
+        "lvl": 0,
+        "tr": "Hide Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "HEAD_GATHERER_HIDE": {
+        "nid": "HEAD_GATHERER_HIDE",
+        "lvl": 0,
+        "tr": "Hide Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      },
+      "SHOES_GATHERER_HIDE": {
+        "nid": "SHOES_GATHERER_HIDE",
+        "lvl": 0,
+        "tr": "Hide Gathering Gear",
+        "st": "Toolmaker",
+        "sp": 30,
+        "sa": 250,
+        "qp": 0.75
+      }
+    },
+    "Food": {
+      "MEAL_SANDWICH": {
+        "nid": "MEAL_SANDWICH",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAL_STEW": {
+        "nid": "MEAL_STEW",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAT": {
+        "nid": "MEAT",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "Mastery": {
+        "nid": "Mastery",
+        "lvl": 0,
+        "tr": "Food",
+        "sp": 30,
+        "ian": true
+      },
+      "BREAD": {
+        "nid": "BREAD",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAL_OMELETTE": {
+        "nid": "MEAL_OMELETTE",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAL_ROAST": {
+        "nid": "MEAL_ROAST",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAL_SOUP": {
+        "nid": "MEAL_SOUP",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAL_PIE": {
+        "nid": "MEAL_PIE",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      },
+      "MEAL_SALAD": {
+        "nid": "MEAL_SALAD",
+        "lvl": 0,
+        "tr": "Food",
+        "st": "Cook",
+        "sp": 30,
+        "sa": 250,
+        "ian": true
+      }
+    }
+  }
+}]
